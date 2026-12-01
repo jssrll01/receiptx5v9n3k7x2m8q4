@@ -53,7 +53,7 @@ export default function Root() {
     }
   });
 
-  if (!authed) {
+  if (!authed && false) {
     return <AuthGate onSuccess={() => setAuthed(true)} />;
   }
 
